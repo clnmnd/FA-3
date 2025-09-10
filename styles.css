@@ -1,0 +1,35 @@
+img{
+  display: block; 
+  margin: 0 auto; 
+}
+#wrap{
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.lyrics{
+  margin: auto;
+  text-align: center;
+  width: 400px;
+  background-color: rgb(114, 190, 248);
+  padding: 20px; 
+  border-radius: 12px;
+}
+
+#songlink {
+  border: 1px solid black;
+  padding: 5px 10px;
+  width: 370px;
+  display: flex;
+  align-items: flex-start;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: white;
+}
+
+#songlink img {
+  width: 25px;
+  margin: auto
+}
